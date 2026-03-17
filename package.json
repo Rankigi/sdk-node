@@ -1,0 +1,50 @@
+{
+  "name": "@rankigi/sdk",
+  "version": "1.0.0",
+  "description": "RANKIGI Node.js SDK — tamper-evident audit trails for AI agents",
+  "license": "MIT",
+  "author": "Rankigi <hello@rankigi.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rankigi/sdk-node.git"
+  },
+  "homepage": "https://rankigi.com/docs",
+  "keywords": [
+    "ai",
+    "agents",
+    "governance",
+    "audit",
+    "compliance",
+    "langchain",
+    "observability",
+    "tamper-evident"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./langchain": {
+      "types": "./dist/langchain.d.ts",
+      "default": "./dist/langchain.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
